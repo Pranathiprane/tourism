@@ -1,0 +1,308 @@
+/* =====================================
+   GLOBAL APP STYLING
+===================================== */
+
+.stApp {
+    background: linear-gradient(135deg, #f5fbf8, #e8f5ef);
+    color: #263238;
+    font-family: "Segoe UI", sans-serif;
+}
+
+/* Main content spacing */
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+}
+
+/* =====================================
+   SIDEBAR
+===================================== */
+
+section[data-testid="stSidebar"] {
+    background: linear-gradient(180deg, #064e3b, #047857);
+}
+
+section[data-testid="stSidebar"] > div {
+    background: transparent;
+}
+
+/* Sidebar default text */
+section[data-testid="stSidebar"] p,
+section[data-testid="stSidebar"] label,
+section[data-testid="stSidebar"] span,
+section[data-testid="stSidebar"] h1,
+section[data-testid="stSidebar"] h2,
+section[data-testid="stSidebar"] h3 {
+    color: #ffffff;
+}
+
+/* =====================================
+   SIDEBAR NAVIGATION DROPDOWN
+===================================== */
+
+/* Dropdown container */
+section[data-testid="stSidebar"] div[data-baseweb="select"] {
+    background-color: #ffffff !important;
+    border-radius: 9px !important;
+}
+
+/* Selected dropdown text */
+section[data-testid="stSidebar"] div[data-baseweb="select"] div,
+section[data-testid="stSidebar"] div[data-baseweb="select"] input {
+    color: #263238 !important;
+    -webkit-text-fill-color: #263238 !important;
+}
+
+/* Dropdown arrow */
+section[data-testid="stSidebar"] div[data-baseweb="select"] svg {
+    fill: #263238 !important;
+}
+
+/* Dropdown options popup */
+div[data-baseweb="popover"] {
+    background-color: #ffffff !important;
+}
+
+div[data-baseweb="popover"] [role="option"],
+div[data-baseweb="popover"] [role="option"] * {
+    color: #263238 !important;
+    -webkit-text-fill-color: #263238 !important;
+}
+
+/* Selected option */
+div[data-baseweb="popover"] [aria-selected="true"] {
+    background-color: #d1fae5 !important;
+}
+
+/* =====================================
+   SIDEBAR RADIO NAVIGATION
+===================================== */
+
+section[data-testid="stSidebar"] div[role="radiogroup"] label {
+    color: #ffffff !important;
+}
+
+section[data-testid="stSidebar"] div[role="radiogroup"] label p {
+    color: #ffffff !important;
+}
+
+/* =====================================
+   HEADINGS
+===================================== */
+
+h1 {
+    color: #065f46 !important;
+    font-weight: 750 !important;
+}
+
+h2 {
+    color: #047857 !important;
+    font-weight: 700 !important;
+}
+
+h3 {
+    color: #047857 !important;
+    font-weight: 650 !important;
+}
+
+/* =====================================
+   INPUT FIELDS
+===================================== */
+
+.stTextInput input,
+.stNumberInput input,
+.stDateInput input,
+.stTimeInput input {
+    background-color: #ffffff !important;
+    color: #263238 !important;
+    border: 1px solid #a7d7c1 !important;
+    border-radius: 8px !important;
+}
+
+/* Input labels */
+.stTextInput label,
+.stNumberInput label,
+.stDateInput label,
+.stTimeInput label,
+.stSelectbox label,
+.stTextArea label {
+    color: #263238 !important;
+    font-weight: 600 !important;
+}
+
+/* Text area */
+.stTextArea textarea {
+    background-color: #ffffff !important;
+    color: #263238 !important;
+    border: 1px solid #a7d7c1 !important;
+    border-radius: 8px !important;
+}
+
+/* Main page selectbox */
+.stSelectbox div[data-baseweb="select"] {
+    background-color: #ffffff !important;
+    border-radius: 8px !important;
+}
+
+.stSelectbox div[data-baseweb="select"] * {
+    color: #263238 !important;
+    -webkit-text-fill-color: #263238 !important;
+}
+
+/* =====================================
+   BUTTONS
+===================================== */
+
+.stButton button {
+    background: linear-gradient(135deg, #059669, #047857) !important;
+    color: #ffffff !important;
+    border: none !important;
+    border-radius: 9px !important;
+    padding: 0.55rem 1.4rem !important;
+    font-weight: 650 !important;
+    transition: 0.3s ease;
+}
+
+.stButton button:hover {
+    background: linear-gradient(135deg, #047857, #065f46) !important;
+    color: #ffffff !important;
+    border: none !important;
+    transform: translateY(-2px);
+}
+
+/* =====================================
+   CARDS AND CONTAINERS
+===================================== */
+
+div[data-testid="stMetric"] {
+    background-color: #ffffff;
+    border: 1px solid #d1e9dc;
+    border-radius: 12px;
+    padding: 18px;
+    box-shadow: 0 3px 12px rgba(0, 80, 50, 0.06);
+}
+
+div[data-testid="stMetricLabel"] {
+    color: #64748b !important;
+}
+
+div[data-testid="stMetricValue"] {
+    color: #047857 !important;
+    font-weight: 750 !important;
+}
+
+/* =====================================
+   DATA TABLES
+===================================== */
+
+div[data-testid="stDataFrame"] {
+    background-color: #ffffff;
+    border-radius: 10px;
+    border: 1px solid #d1e9dc;
+}
+
+/* =====================================
+   ALERTS AND STATUS
+===================================== */
+
+div[data-testid="stAlert"] {
+    border-radius: 10px;
+}
+
+/* =====================================
+   DATE PICKER
+===================================== */
+
+div[data-baseweb="calendar"] {
+    background-color: #ffffff !important;
+}
+
+div[data-baseweb="calendar"] * {
+    color: #263238 !important;
+}
+
+/* =====================================
+   FILE UPLOADER
+===================================== */
+
+div[data-testid="stFileUploader"] {
+    background-color: #ffffff;
+    border: 1px dashed #059669;
+    border-radius: 10px;
+    padding: 12px;
+}
+
+/* =====================================
+   SCROLLBAR
+===================================== */
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #e8f5ef;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #059669;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #047857;
+}
+
+/* =====================================
+   EXPANDER
+===================================== */
+
+div[data-testid="stExpander"] {
+    background-color: #ffffff;
+    border: 1px solid #d1e9dc;
+    border-radius: 10px;
+}
+
+/* =====================================
+   DIVIDERS
+===================================== */
+
+hr {
+    border-color: #c8e6d5 !important;
+}
+
+/* =====================================
+   FOOTER
+===================================== */
+
+footer {
+    visibility: hidden;
+}
+/* Green Register Button */
+div[data-testid="stFormSubmitButton"] button {
+    background: linear-gradient(90deg, #008f45, #006b35) !important;
+    color: white !important;
+    border: none !important;
+    border-radius: 10px !important;
+    font-weight: 600 !important;
+}
+
+/* Hover Effect */
+div[data-testid="stFormSubmitButton"] button:hover {
+    background: #005c2d !important;
+    color: white !important;
+}
+/* Analytics Download CSV Buttons */
+div[data-testid="stDownloadButton"] button {
+    background: #008f45 !important;
+    color: #ffffff !important;
+    border: none !important;
+    border-radius: 10px !important;
+    font-weight: 700 !important;
+    padding: 10px 18px !important;
+}
+
+div[data-testid="stDownloadButton"] button:hover {
+    background: #006b35 !important;
+    color: #ffffff !important;
+}
