@@ -83,25 +83,25 @@ if page == "Home":
     </div>
     """, unsafe_allow_html=True)
 
-    # DESTINATION CATEGORIES
-    destinations = [
-        ("Mountains", "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b"),
-        ("Beaches", "https://images.unsplash.com/photo-1507525428034-b723cf961d3e"),
-        ("Waterfalls", "https://images.unsplash.com/photo-1432405972618-c60b0225b8f9"),
-        ("Heritage", "https://images.unsplash.com/photo-1564507592333-c60657eea523")
-    ]
+# DESTINATION CATEGORIES
+destinations = [
+    ("Mountains", "https://images.unsplash.com/photo-1464278533981-50106e6176b1?w=800"),
+    ("Beaches", "https://images.unsplash.com/photo-1519046904884-53103b34b206?w=800"),
+    ("Waterfalls", "https://images.unsplash.com/photo-1511497584788-876760111969?w=800"),
+    ("Heritage", "https://images.unsplash.com/photo-1599661046827-dacff0c0f09a?w=800")
+]
 
-    cols = st.columns(4)
+cols = st.columns(4)
 
-    for col, (name, image) in zip(cols, destinations):
-        with col:
-            st.image(image, use_container_width=True)
-            st.markdown(
-                f"<h4 style='text-align:center;color:#34483d;'>{name}</h4>",
-                unsafe_allow_html=True
-            )
+for col, (name, image) in zip(cols, destinations):
+    with col:
+        st.image(image, use_container_width=True)
+        st.markdown(
+            f"<h4 style='text-align:center;color:#34483d;'>{name}</h4>",
+            unsafe_allow_html=True
+        )
 
-    st.markdown("---")
+st.markdown("---")
 
   
     # FEATURED HOTELS
