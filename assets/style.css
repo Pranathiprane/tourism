@@ -1,9 +1,9 @@
 /* =====================================
    GLOBAL APP STYLING
 ===================================== */
-
 .stApp {
-    background: linear-gradient(135deg, #f5fbf8, #e8f5ef);
+    background: linear-gradient(135deg, #f6fbf8, #e8f5ef);
+
     color: #263238;
     font-family: "Segoe UI", sans-serif;
 }
